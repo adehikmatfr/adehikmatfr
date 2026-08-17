@@ -188,14 +188,24 @@ func main() {
 
 [![Spotify Profile](https://img.shields.io/badge/Follow_on_Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/313uxdeb7kltxkjfyvngcd3p4bzy?si=LARjSEb-R06l6sMJ_fLk0w&nd=1&dlsi=76db572e3b404bd5)
 
-<!-- 
-  💡 Want to restore the live "Now Playing" Spotify widget?
-  You can self-host for free in ~10 minutes:
-  → Fork: https://github.com/Walkator/spotify-readme
-  → Deploy to Vercel with your Spotify API credentials
-  → Replace the badge above with:
-     [![Spotify](https://{your-project}.vercel.app/api)](https://open.spotify.com/user/313uxdeb7kltxkjfyvngcd3p4bzy)
--->
+[![Spotify](https://spotify-readme-six-chi.vercel.app/api?theme=dark)](https://open.spotify.com/user/313uxdeb7kltxkjfyvngcd3p4bzy)
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**🔝 Top Tracks**
+<img src="https://spotify-readme-six-chi.vercel.app/api/top?theme=dark" alt="Top Spotify Tracks" width="100%" />
+
+</td>
+<td valign="top" width="50%">
+
+**🕒 Recently Played**
+<img src="https://spotify-readme-six-chi.vercel.app/api/recent?theme=dark" alt="Recently Played on Spotify" width="100%" />
+
+</td>
+</tr>
+</table>
 
 </div>
 
