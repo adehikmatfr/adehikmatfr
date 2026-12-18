@@ -39,44 +39,6 @@
 
 ---
 
-## 👨‍💻 About Me
-
-```go
-package main
-
-import "fmt"
-
-type Engineer struct {
-	Name         string
-	Role         string
-	Location     string
-	Experience   string
-	Specialties  []string
-	CurrentFocus string
-	FunFact      string
-}
-
-func main() {
-	me := Engineer{
-		Name:       "Ade Hikmat Pauji Ridwan",
-		Role:       "Backend Engineer",
-		Location:   "Bandung, West Java, Indonesia 🇮🇩",
-		Experience: "5+ years",
-		Specialties: []string{
-			"Golang & Clean Architecture",
-			"Microservices & Event-Driven Systems",
-			"Logistics & Omnichannel Platforms",
-			"Distributed Systems & Observability",
-		},
-		CurrentFocus: "Scaling distributed systems at PT Natada Solusi Teknologi",
-		FunFact:      "I love playing guitar & singing 🎸",
-	}
-	fmt.Printf("Hello World! I'm %s 👋\n", me.Name)
-}
-```
-
----
-
 ## 🚀 What I Do
 
 <table>
